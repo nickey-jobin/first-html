@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nickey | Creative Developer</title>
+
+```
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background: #080808;
+        color: white;
+    }
+
+    header {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        padding: 20px 8%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: rgba(8, 8, 8, 0.8);
+        backdrop-filter: blur(15px);
+        z-index: 1000;
+    }
+
+    .logo {
+        font-size: 26px;
+        font-weight: bold;
+        color: #00eaff;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 30px;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #00eaff;
+    }
+
+    .hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        padding: 120px 8% 60px;
+        background:
+            radial-gradient(circle at 80% 30%, #003c4a, transparent 30%),
+            radial-gradient(circle at 20% 80%, #24114a, transparent 30%);
+    }
+
+    .hero-content {
+        max-width: 700px;
+    }
+
+    .hero h1 {
+        font-size: clamp(45px, 8vw, 90px);
+        line-height: 1;
+        margin-bottom: 25px;
+    }
+
+    .hero h1 span {
+        color: #00eaff;
+    }
+
+    .hero p {
+        font-size: 20px;
+        color: #aaa;
+        line-height: 1.6;
+        margin-bottom: 35px;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 15px 30px;
+        border-radius: 30px;
+        background: #00eaff;
+        color: #000;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0 25px #00eaff;
+    }
+
+    section {
+        padding: 100px 8%;
+    }
+
+    .section-title {
+        text-align: center;
+        font-size: 42px;
+        margin-bottom: 50px;
+    }
+
+    .section-title span {
+        color: #00eaff;
+    }
+
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+    }
+
+    .card {
+        padding: 35px;
+        background: #111;
+        border: 1px solid #222;
+        border-radius: 20px;
+        transition: 0.4s;
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+        border-color: #00eaff;
+        box-shadow: 0 0 25px rgba(0, 234, 255, 0.2);
+    }
+
+    .card h3 {
+        color: #00eaff;
+        margin-bottom: 15px;
+        font-size: 24px;
+    }
+
+    .card p {
+        color: #aaa;
+        line-height: 1.6;
+    }
+
+    .contact {
+        text-align: center;
+        background: #0d0d0d;
+    }
+
+    footer {
+        text-align: center;
+        padding: 25px;
+        color: #777;
+        border-top: 1px solid #222;
+    }
+
+    @media (max-width: 700px) {
+        header {
+            padding: 20px;
+        }
+
+        nav a {
+            margin-left: 10px;
+            font-size: 13px;
+        }
+
+        .hero {
+            padding: 130px 20px 60px;
+        }
+
+        section {
+            padding: 80px 20px;
+        }
+    }
+</style>
+```
+
+</head>
+
+<body>
+
+```
+<header>
+    <div class="logo">NICKEY.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Creative <span>Developer</span></h1>
+
+        <p>
+            I create modern websites, creative digital experiences,
+            music projects and powerful ideas using technology.
+        </p>
+
+        <a href="#projects" class="btn">Explore My Work</a>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">My <span>Skills</span></h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>HTML & CSS</h3>
+            <p>Creating modern, responsive and professional websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>Adding animations, interactions and smart features.</p>
+        </div>
+
+        <div class="card">
+            <h3>Python</h3>
+            <p>Building programs, games and useful automation projects.</p>
+        </div>
+
+        <div class="card">
+            <h3>Creative Media</h3>
+            <p>Photography, music, keyboard and video editing.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Featured <span>Projects</span></h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Website Project</h3>
+            <p>A modern responsive website built using HTML and CSS.</p>
+        </div>
+
+        <div class="card">
+            <h3>Python Game</h3>
+            <p>An interactive game created with Python programming.</p>
+        </div>
+
+        <div class="card">
+            <h3>Music Project</h3>
+            <p>Creative music composition and keyboard performance.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">Let's <span>Connect</span></h2>
+
+    <p style="color:#aaa; margin-bottom:25px;">
+        Have an idea? Let's create something amazing.
+    </p>
+
+    <a href="contact.html" class="btn">Contact Me</a>
+</section>
+
+<footer>
+    © 2026 Nickey. All Rights Reserved.
+</footer>
+```
+
+</body>
+</html>
